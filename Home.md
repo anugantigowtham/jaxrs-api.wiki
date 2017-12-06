@@ -1,0 +1,1 @@
+This project is to provide sample application for rest full api using jersey with all CRUD operations
